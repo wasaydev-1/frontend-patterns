@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { Navigation, InstallPWA } from "@/components";
+import { Navigation } from "@/components";
 import { QueryProvider } from "../providers/QueryProvider";
 
 const geistSans = Geist({
@@ -51,7 +51,6 @@ export default function RootLayout({
         <QueryProvider>
           <Navigation />
           {children}
-          <InstallPWA />
           {/* Always clear service workers in development to prevent refresh loops */}
           {process.env.NODE_ENV === 'development' && (
             <script

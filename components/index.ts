@@ -5,5 +5,4 @@ export { Card, type CardProps } from './Card';
 export { Modal, type ModalProps } from './Modal';
 export { TaskItem, type TaskItemProps, type Task } from './TaskItem';
 export { Navigation } from './Navigation';
-export { InstallPWA } from './InstallPWA';
 export { TaskProgressGraph, type TaskProgressGraphProps, type GraphDataPoint } from './TaskProgressGraph';
